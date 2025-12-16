@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitals Override Challenge</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="monitor-frame">
+            <header id="monitor-header">
+                DOVIC Triage Monitor // SP-001 (CRITICAL)
+            </header>
+            <div id="screen-overlay">
+                <canvas id="ecg-canvas" width="600" height="250"></canvas>
+                
+                <div id="safe-zone"></div>
+                
+                <div id="feedback-text">AWAITING SYNC...</div>
+                
+                <footer id="status-bar">
+                    <span id="time-display">TIME: 00:60</span>
+                    <span id="score-display">HITS: 0 / MISSES: 0</span>
+                </footer>
+            </div>
+        </div>
+        
+        <div id="control-panel">
+            <button id="override-button" disabled data-resident-skill="16">
+                [ SYNC / OVERRIDE ]
+            </button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
